@@ -2,7 +2,7 @@
 title: Existing Hardware
 description: Hardware that runs FluidNC
 published: true
-date: 2026-10-23T18:44:41.422Z
+date: 2026-11-26T18:29:35.124Z
 tags: 
 editor: markdown
 dateCreated: 2022-07-21T12:57:33.399Z
@@ -20,7 +20,7 @@ If you want to add something to this page, [read this first](http://wiki.fluidnc
 
 ***
 
-# Avaialable Controllers
+# Available Controllers
 
 These are controller that are available for purchase as far as we know.
 
@@ -30,7 +30,7 @@ These are controller that are available for purchase as far as we know.
 - **Wiki Page:** [Yes](http://wiki.fluidnc.com/en/hardware/official/greyhound)
 - **FluidNC Supporter:** Yes (project founder)
 - **Discord Name** @bartdring 
-- **For Sale:** Available Mid November 2026 at [Elecrow](http://www.elecrow.com)
+- **For Sale:** [Elecrow](https://www.elecrow.com/greyhound-cnc-controller-for-fluidnc.html)
 - **Description:** 6 Axis ESP32-S3 Controller designed for use with external stepper driver modules. It supports wired Ethernet via optional module. [See wiki page for full details.](http://wiki.fluidnc.com/en/hardware/official/greyhound)
 
 ![grey1.jpg](/hardware/greyhound/grey1.jpg =x500)
