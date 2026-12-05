@@ -2,7 +2,7 @@
 title: Greyhound 6x S3 Controller
 description: The 2nd generation 6x controller
 published: true
-date: 2026-12-05T16:16:20.204Z
+date: 2026-12-05T16:18:41.369Z
 tags: 
 editor: markdown
 dateCreated: 2026-09-17T14:49:53.603Z
@@ -26,7 +26,7 @@ This is designed for people who prefer screw terminals over crimp connectors. If
 
 # Features
 
-- (6) Motor connectors for [external stepper drivers](http://wiki.fluidnc.com/en/support/external_stepper_motor_drivers). Each motor has separate step, direction and enable signals. LEDs are on each signal to help with setup.
+- (6) Motor connectors for [external stepper drivers](http://wiki.fluidnc.com/en/support/external_stepper_motor_drivers). Each motor has separate step, direction and enable signals. LEDs are on each signal to help with setup. This is designed for drivers that you to use a common positive voltage and switch the negative side. This is the most common type. [See below for more details](http://wiki.fluidnc.com/en/hardware/official/greyhound#motor-driver-terminals).
 - (10) Inputs for switches (limits, probes, control)
 - (2) 3A MOSFETs to drive relays, solenoids and valves.
 - (4) 5V Output signals with PWM capability
