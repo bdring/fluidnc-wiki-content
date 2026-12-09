@@ -2,7 +2,7 @@
 title: 6x CNC Controller
 description: A Complete CNC Controller for 6 Motor Drivers
 published: true
-date: 2026-04-29T12:44:53.768Z
+date: 2026-12-09T17:24:25.263Z
 tags: 
 editor: markdown
 dateCreated: 2023-11-18T23:07:37.505Z
@@ -111,11 +111,15 @@ Install the version with the highest number. Do not use any test releases unless
 
 See the [general installation page](/installation) for more information and alternative methods.
 
-# Motors
+# Stepper Motor Driver Outputs
 
 ![external_stepper.jpg](/hardware/external_stepper.jpg =x200)
 
 The controller is designed for external stepper driver modules[external_stepper_motor_drivers](/en/support/external_stepper_motor_drivers) that accept 5V step, direction, and enable signals. They all use [i2so](http://wiki.fluidnc.com/en/support/controller_design_guidelines#i2so-chips)  pins, so you need to use I2S_STATIC or I2S_STREAM in the [stepping section](http://wiki.fluidnc.com/en/config/axes#stepping) of your config file.
+
+The outputs are driven by 74AHCT595 shift register chips. Each push-pull pin can drive 5V or sink to ground. The maximum current is 25mA for each pin and 75mA max total current. They are ideal for both TTL and opto based input pins on stepper motor drivers.
+
+Most people use a common gnd, but you can also use a common 5V or any combination of wiring.
 
 ```yaml
 stepping:
