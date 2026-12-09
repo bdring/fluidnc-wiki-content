@@ -947,6 +947,22 @@ The name of this FluidNC instance for Bluetooth scanning (default "FluidNC").
 
  
 
+## $LCD/Enable
+
+**ESP32-P4 only.** Enables the LCD touch panel (Waveshare 10.1" DSI panel). The default is **OFF**. A change takes effect after a restart.
+
+When **ON**, the panel starts at boot and takes these board resources, so the machine config cannot use them:
+
+- GPIO7 and GPIO8 (the panel's I2C bus)
+- GPIO9, GPIO10, GPIO12, GPIO13 and GPIO53 (the ES8311 audio codec and amplifier)
+- The I2C0 controller. An `i2c0:` section in the config file fails to start with "I2C0 is in use by the LCD panel".
+
+When **OFF**, the panel is not started, and those pins and I2C0 are free for the machine config.
+
+```
+$LCD/Enable=ON
+```
+
 # Realtime Commands
   
 Realtime commands can be sent at any time. They are processed immediately and not put in the commands buffer. 
