@@ -2,7 +2,7 @@
 title: MyMiniCNC Doctor
 description: Free CNC diagnostics, configuration, calibration and maintenance software for FluidNC.
 published: true
-date: 2026-12-29T14:28:38.170Z
+date: 2026-12-29T14:32:10.568Z
 tags: cnc, gcode, fluidnc, myminicnc, diagnostics, configuration, calibration, esp32, software, free, laser
 editor: markdown
 dateCreated: 2026-12-29T14:25:59.648Z
