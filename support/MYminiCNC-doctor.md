@@ -2,7 +2,7 @@
 title: MyMiniCNC Doctor
 description: Free CNC diagnostics, configuration, calibration and maintenance software for FluidNC.
 published: true
-date: 2026-12-29T14:32:10.568Z
+date: 2026-12-29T17:55:34.223Z
 tags: cnc, gcode, fluidnc, myminicnc, diagnostics, configuration, calibration, esp32, software, free, laser
 editor: markdown
 dateCreated: 2026-12-29T14:25:59.648Z
@@ -113,3 +113,11 @@ Feedback and suggestions from FluidNC users are welcome.
 - [Official project website](https://myminicnc.it/)
 - [MyMiniCNC Doctor - English](https://myminicnc.it/doctor-en.php)
 - [MyMiniCNC Doctor - Italian](https://myminicnc.it/doctor.php)
+
+## Join the MyMiniCNC Community
+
+Join our official Discord server to follow the development of MyMiniCNC Touch Control, receive firmware updates, report bugs, request new features and share your CNC projects.
+
+[![Join our Discord](https://img.shields.io/badge/Discord-Join%20our%20community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/A4Mjbaq4F)
+
+**Official Discord:** https://discord.gg/A4Mjbaq4F
