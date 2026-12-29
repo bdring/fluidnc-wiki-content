@@ -2,7 +2,7 @@
 title: MyMiniCNC Touch Control
 description: Standalone ESP32-S3 Touchscreen Pendant for FluidNC
 published: true
-date: 2026-12-29T17:50:18.547Z
+date: 2026-12-29T17:54:44.183Z
 tags: cnc, probe, fluidnc, myminicnc, diagnostics, cam, minicam, smart
 editor: markdown
 dateCreated: 2026-12-29T17:50:18.547Z
@@ -222,5 +222,12 @@ https://myminicnc.it/touch-control.php?lang=en
 https://myminicnc.it
 
 ---
+## Join the MyMiniCNC Community
+
+Join our official Discord server to follow the development of MyMiniCNC Touch Control, receive firmware updates, report bugs, request new features and share your CNC projects.
+
+[![Join our Discord](https://img.shields.io/badge/Discord-Join%20our%20community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/A4Mjbaq4F)
+
+**Official Discord:** https://discord.gg/A4Mjbaq4F
 
 Developed by MyMiniCNC for the FluidNC community.
