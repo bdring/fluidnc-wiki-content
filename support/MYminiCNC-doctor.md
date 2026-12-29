@@ -2,7 +2,7 @@
 title: MyMiniCNC Doctor
 description: Free CNC diagnostics, configuration, calibration and maintenance software for FluidNC.
 published: true
-date: 2026-12-29T17:55:34.223Z
+date: 2026-12-29T19:40:22.620Z
 tags: cnc, gcode, fluidnc, myminicnc, diagnostics, configuration, calibration, esp32, software, free, laser
 editor: markdown
 dateCreated: 2026-12-29T14:25:59.648Z
@@ -114,10 +114,14 @@ Feedback and suggestions from FluidNC users are welcome.
 - [MyMiniCNC Doctor - English](https://myminicnc.it/doctor-en.php)
 - [MyMiniCNC Doctor - Italian](https://myminicnc.it/doctor.php)
 
-## Join the MyMiniCNC Community
+## Official Website, Documentation & Community
 
-Join our official Discord server to follow the development of MyMiniCNC Touch Control, receive firmware updates, report bugs, request new features and share your CNC projects.
+[![Website](https://img.shields.io/badge/MyMiniCNC-Official%20Website-FF8500?style=for-the-badge)](https://myminicnc.it/touch-control.php?lang=en)
 
-[![Join our Discord](https://img.shields.io/badge/Discord-Join%20our%20community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/A4Mjbaq4F)
+[![FluidNC Wiki](https://img.shields.io/badge/FluidNC-Wiki%20Documentation-blue?style=for-the-badge)](http://wiki.fluidnc.com/en/features/MyMiniCNC-Touch-Control)
 
-**Official Discord:** https://discord.gg/A4Mjbaq4F
+[![Discord](https://img.shields.io/badge/Discord-Join%20Our%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/A4Mjbaq4F)
+
+[![Download Firmware](https://img.shields.io/badge/Download-Firmware-brightgreen?style=for-the-badge&logo=github)](https://github.com/Swisusto/MyMiniCNC_TouchControl/releases)
+
+
