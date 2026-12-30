@@ -16,7 +16,7 @@ The local file system is the area of the ESP32's on-module FLASH that holds file
 
 ### If you are not sure which file system you have
 
-Convert anyway.  Both methods below are safe on either kind: on a file system that is already LittleFS they just rewrite it as LittleFS with the same files.
+Send `$LocalFS/List` and look at the line at the end of the listing.  It starts with either `[/spiffs` or `[/littlefs`.  If it says `littlefs`, you do not need to convert; just install the new version.
 
 ### Converting with an SD card
 
@@ -56,5 +56,7 @@ $LocalFS/Backup  - copies everything on the local fs to /sd/localfs_copy
 $LocalFS/Restore - copies /sd/localfs_copy back to the local fs
 $LocalFS/Format  - erases the local fs and creates an empty LittleFS file system
 ```
+
+`$LocalFS/Backup`, `$LocalFS/Restore` and `$LocalFS/Migrate` do not copy subdirectories.  If a LittleFS file system has any, save the files in them to a computer before you reformat it.
 
 You should always keep copies of important files like your config file on a separate computer.
