@@ -20,6 +20,8 @@ Send `$LocalFS/List` and look at the line at the end of the listing.  It starts 
 
 ### Converting with an SD card
 
+If the SD card already has a `/localfs_copy` folder, delete or rename it first.  Any old files in it would be copied to your controller.
+
 On your current firmware (v4.1.1 or earlier), send `$LocalFS/Migrate`.  It copies all the files on the local file system to the SD card, reformats the local file system as LittleFS, then copies the files back.  The copies stay on the SD card in `/localfs_copy`.
 
 Then install the new version.
