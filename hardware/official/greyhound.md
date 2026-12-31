@@ -2,7 +2,7 @@
 title: Greyhound 6x S3 Controller
 description: The 2nd generation 6x controller
 published: true
-date: 2026-12-05T16:18:41.369Z
+date: 2026-12-31T15:13:56.914Z
 tags: 
 editor: markdown
 dateCreated: 2026-09-17T14:49:53.603Z
@@ -48,7 +48,7 @@ This is designed for people who prefer screw terminals over crimp connectors. If
 
 # Where to buy it
 
-Elecrow coming soon.
+- [Elecrow](https://www.elecrow.com/greyhound-cnc-controller-for-fluidnc.html)
 
 # Getting Started
 
