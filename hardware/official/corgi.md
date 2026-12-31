@@ -2,7 +2,7 @@
 title: Corgi CNC Controller
 description: 
 published: true
-date: 2026-10-29T13:54:26.769Z
+date: 2026-12-31T14:45:49.022Z
 tags: 
 editor: markdown
 dateCreated: 2025-07-31T13:45:22.446Z
@@ -123,6 +123,8 @@ stepping:
 ```
 
 Each connector has a disable signal, step signal, direction signal, gnd and 5V. You can either use gnd or 5V as the common pin.
+
+The outputs are driven by (3) [74AHCT595](http://wiki.fluidnc.com/en/support/controller_design_guidelines#i2so-chips) shift register chips. Each chips has 8 outputs. Each push-pull pin can drive 5V or sink to ground. The maximum current is 25mA for each pin and 75mA max total current per chip. They are ideal for both TTL and opto based input pins on stepper motor drivers.
 
 Any motor output can be used for any axis or motor number. They are labeled Motor1 through motor6, just for reference. Here are the pins for each motors.
 
