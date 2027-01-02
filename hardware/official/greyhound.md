@@ -2,7 +2,7 @@
 title: Greyhound 6x S3 Controller
 description: The 2nd generation 6x controller
 published: true
-date: 2026-12-31T15:13:56.914Z
+date: 2027-01-02T16:23:49.212Z
 tags: 
 editor: markdown
 dateCreated: 2026-09-17T14:49:53.603Z
@@ -207,6 +207,16 @@ The outputs are from left to right.
 - gpio.5 (note this will also activate MOSFET2)
 - gpio.46
 - gpio.45
+
+Here is an example using them as [state status](http://wiki.fluidnc.com/en/config/status_outputs) indicators.
+
+```yaml
+status_outputs:
+  report_interval_ms: 200
+  idle_pin: gpio.5
+  run_pin: gpio.5
+  hold_pin: gpio.45
+```
 
 # Spindles
 
