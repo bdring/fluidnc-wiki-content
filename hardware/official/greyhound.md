@@ -2,7 +2,7 @@
 title: Greyhound 6x S3 Controller
 description: The 2nd generation 6x controller
 published: true
-date: 2027-01-02T16:23:49.212Z
+date: 2027-01-02T16:25:39.898Z
 tags: 
 editor: markdown
 dateCreated: 2026-09-17T14:49:53.603Z
@@ -213,7 +213,7 @@ Here is an example using them as [state status](http://wiki.fluidnc.com/en/confi
 ```yaml
 status_outputs:
   report_interval_ms: 200
-  idle_pin: gpio.5
+  idle_pin: gpio.4
   run_pin: gpio.5
   hold_pin: gpio.45
 ```
