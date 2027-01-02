@@ -37,3 +37,14 @@ Fusion 360 does not currently have a dedicated FluidNC post processor, so use it
 {.is-warning}
 
 To find this option, open the post-processing dialog (the "Post Process" action after generating a toolpath), select the **grbl** post, and look in the **Safe Retracts** setting in the **General** section.
+
+## VibeCNC
+
+[VibeCNC](https://vibecnc.com/) (browser-based 2D and 3D CAD/CAM for CNC woodworking routers) includes built-in dedicated FluidNC post processors:
+
+- **FluidNC ATC Arcs (mm)** / **FluidNC ATC Arcs (inch)** (3-axis routing/milling with `G2`/`G3` arcs and optional `M6` tool changes)
+- **FluidNC ATC Straight (mm)** / **FluidNC ATC Straight (inch)** (segmented straight moves)
+- **FluidNC ATC Wrap X to A** / **Wrap Y to A** (4th-axis rotary, with standard or `G93` inverse-time feed variants)
+- **FluidNC / grblHAL Laser M4 Dynamic** (diode laser with dynamic `M4` power) and **GRBL / grblHAL / FluidNC 2-Axis Plasma**
+
+By default, VibeCNC retracts to job-relative clearance heights (`Z1`/`Z2`) rather than fixed `G28`/`G53` machine coordinates and outputs strict 7-bit ASCII GCode. Choose the metric (`mm`) or inch FluidNC post matching your machine configuration in Machine Configuration or the Save Toolpaths dialog.
